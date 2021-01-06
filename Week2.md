@@ -23,8 +23,11 @@ You’ll be working with these three files:
 
 Guidelines for the Todo app:
 * Each item is to be taken as input from the user
+* User should be able to add and remove items from the list as per his/her need
 * Try Making it responsive
-* Make it look pretty.<br>
+* Make it look pretty
+
+<br>
 
 
 **NOTE:**<br>
