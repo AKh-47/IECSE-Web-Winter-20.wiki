@@ -46,11 +46,11 @@ code .
 * Finally, push your code. command - `git push origin <branch-name>`
 
 ```
-git checkout -b <your-name-here> // you only need to run this command once, to create your branch
-git checkout <your-name-here>	// to make sure you are in your own branch
+git checkout -b <branch-name> // this command will create a branch, use your full name in the format first-last for your branch name
+git checkout <branch-name>	// to make sure you are in your own branch
 git add .	// adds all files and subfolders to be committed in the current directory
 git commit -m "message"
-git push origin <your-name-here>
+git push origin <branch-name>
 ```
 * All tasks will be posted on the [wiki](https://github.com/AKh-47/IECSE-Web-Winter-20/wiki)
 * Do not hesitate to DM your mentors regarding any doubts you may have
