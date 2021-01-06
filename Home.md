@@ -46,7 +46,7 @@ code .
 * Finally, push your code. command - `git push origin <branch-name>`
 
 ```
-git checkout -b <branch-name> // this command will create a branch, use your full name in the format first-last for your branch name
+git checkout -b <branch-name> // Use your full name in the format first-last for your branch name
 git checkout <branch-name>	// to make sure you are in your own branch
 git add .	// adds all files and subfolders to be committed in the current directory
 git commit -m "message"
