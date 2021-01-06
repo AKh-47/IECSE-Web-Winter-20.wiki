@@ -1,4 +1,4 @@
-**Learning Javascript** 
+# JavaScript
 
 JavaScript is a very powerful client-side scripting language. It is used mainly for enhancing the interaction of a user with the webpage. For this part of the task,<br>
 
