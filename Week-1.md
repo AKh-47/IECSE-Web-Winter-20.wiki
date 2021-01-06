@@ -18,7 +18,7 @@ Your Task for this week is to make a simple landing page
 
 ***
 
-## Flexbox
+### Flexbox
 
 Flexbox is used to layout content with CSS
 
@@ -29,9 +29,33 @@ Flexbox is used to layout content with CSS
 
 ***
 
+### Responsive Design
+
+Responsive websites look good on every screen, from a mobile phone to a television. We use **Media Queries** to achieve this.<br/><br/>
+**Only learn responsive design after you are done with the CSS basics and Flexbox**
+
+#### Resources:
+* [Media Query Intro](https://www.youtube.com/watch?v=yU7jJ3NbPdA&t=308s)
+* [Complete Playlist](https://www.youtube.com/watch?v=3tLb3i7GB38&list=PL4cUxeGkcC9g9Vh9MAA-XKnfJsWZnPZFw)
+
+#### Additional Resources:
+* [Youtube](https://www.youtube.com/watch?v=srvUrASNj0s&t=2188s)
+
+***
+
+
 ### Additional Resources:
 * [Article](https://medium.com/the-andela-way/basic-introduction-to-css-81f6041b92d0)<br/>
 * [Complete Tutorial](https://www.youtube.com/watch?v=1Rs2ND1ryYc&t=8081s)
 
-### Note: 
-Only continue after you have learned the things mentioned above thoroughly
+
+***
+
+# Task
+
+* Your Task is the recreate a landing page. You can find the image in the master branch in the week1 folder. You are supposed to make a website using everything you have learned so far.
+* If you have gone through responsive design, you are supposed to make your website responsive (Make it look good on mobile devices).
+Use the chrome dev tools for development
+* Create a folder named week1 in your project directory and add all your code for this week there.
+* Follow the instructions in the [home page](https://github.com/AKh-47/IECSE-Web-Winter-20/wiki) of this wiki to push your code
+
