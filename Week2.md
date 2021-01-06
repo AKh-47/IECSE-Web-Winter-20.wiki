@@ -1,4 +1,4 @@
-For this task you have to design a Todo Webapp using HTML, CSS, and Javascript. 
+For this week you have to design a Todo app using HTML, CSS, and Javascript. 
 
 JavaScript is a very powerful client-side scripting language. It is used mainly for enhancing the interaction of a user with the webpage. For this part of the task,<br>
 
@@ -9,7 +9,7 @@ You’ll be working with these three files:
 * script.js - JavaScript file.
 
 Guidelines for the Todo app:
-* Each item is to be taken as a input from the user:
+* Each item is to be taken as input from the user
 * Try Making it responsive
 * Make it look pretty.<br>
 
