@@ -1,9 +1,3 @@
-# Welcome to Winter Bootcamp 2020
-
-The goal of this bootcamp is to get you familiar with the fundamentals of web development. The skills you learn here are the building blocks for any web project. The bootcamp consists of 5 weeks. Each week will have a small task that you will need to complete to solidify your skills.
-By the end of this bootcamp you will be familiar with HTML, CSS, and JavaScript.
-
-
 # Git and Github
 
 * Git is an open-source system, that is used for version control while developing software. It is used for tracking changes, and is meant for easy collaborations.
