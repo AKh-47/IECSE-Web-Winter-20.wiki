@@ -54,4 +54,3 @@ git push origin <branch-name>
 ```
 * All tasks will be posted on the [wiki](https://github.com/AKh-47/IECSE-Web-Winter-20/wiki)
 * Do not hesitate to DM your mentors regarding any doubts you may have
-* Onwards to [Week 0](https://github.com/AKh-47/IECSE-Web-Winter-20/wiki/Week-0)
