@@ -1,8 +1,8 @@
 # HTML
 
-### Your task this week is to setup your development environment and learn HTML
+### Your task this week is to set up your development environment and learn HTML
 
-HTML is a markup language used to write content which is displayed in a web browser
+HTML is a markup language used to write content that is displayed in a web browser
 
 ### Resources:
 * [Youtube](https://www.youtube.com/watch?v=UB1O30fR-EE&t=650s) 
@@ -10,3 +10,5 @@ HTML is a markup language used to write content which is displayed in a web brow
 
 ### Additional Resources:
 * [Full Tutorial](https://www.youtube.com/watch?v=pQN-pnXPaVg&t=6614s)
+
+**There is no submission for this week but practice what you have learned, it will prepare you for next week's task**
