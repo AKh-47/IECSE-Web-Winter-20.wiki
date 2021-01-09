@@ -3,8 +3,6 @@
 * Git is an open-source system, that is used for version control while developing software. It is used for tracking changes, and is meant for easy collaborations.
 * Github is where you can host your git repositories, and collaborate using git on the internet. Github can be used from the browser or from the git command line.
 
-Refer to the [wiki](https://github.com/AKh-47/IECSE-Web-Winter-20/wiki/Introduction-to-Git-and-GitHub) for a detailed explanation
-
 # Visual Studio Code
 
 We Highly recommend using VS Code with its live compiler extension for web development.
