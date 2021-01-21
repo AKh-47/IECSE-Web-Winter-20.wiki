@@ -55,7 +55,7 @@ For this task, you'll have to create the website given below.
 
 ![Website](https://github.com/AKh-47/IECSE-Web-Winter-20/blob/master/Task%201/images/task1.gif)
 
-#### Note: All the necessary images are provided in the main branch.
+#### Note: All the necessary [images](https://github.com/AKh-47/IECSE-Web-Winter-20/tree/master/Task%201/images) are provided in the master branch.
 
 ### Documenting Your Work
 To submit your work for this task, follow these steps :
