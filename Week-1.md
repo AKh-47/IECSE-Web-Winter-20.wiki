@@ -51,7 +51,7 @@ Responsive websites look good on every screen, from a mobile phone to a televisi
 
 ## Task
 
-For this task, you'll have to create the website given below.
+For this task, you'll have to create the website given below using pure HTML and CSS
 
 ![Website](https://github.com/AKh-47/IECSE-Web-Winter-20/blob/master/Task%201/images/task1.gif)
 
