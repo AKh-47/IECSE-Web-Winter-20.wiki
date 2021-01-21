@@ -48,5 +48,32 @@ Responsive websites look good on every screen, from a mobile phone to a televisi
 * [Article](https://medium.com/the-andela-way/basic-introduction-to-css-81f6041b92d0)<br/>
 * [Complete Tutorial](https://www.youtube.com/watch?v=1Rs2ND1ryYc&t=8081s)
 
-### The Task for this week will be up in a few days. Get acquainted with the fundamentals of CSS before then
+
+## Task
+
+For this task, you'll have to create the website given below.
+
+![Website](https://github.com/AKh-47/IECSE-Web-Winter-20/blob/master/Task%201/images/task1.gif)
+
+#### Note: All the necessary images are provided in the main branch.
+
+### Documenting Your Work
+To submit your work for this task, follow these steps :
+* Create a folder named `Task 1`
+* You need to add the following things to your folder: index.html, a CSS file, and the assets folder. *Please note that you have to add all these files and folders in the `Task 1` folder.*  
+ 
+You can also document your progress in a Markdown file in the following format:
+```markdown
+# Week 1
+
+## Task Description:
+// task description here
+
+## Website Screenshots:
+// Website screenshots here
+
+## Fonts Used:
+// mention all the fonts used 
+```
+
 #### Note: You will not be allowed to use any framework for styling (No Bootstrap)
